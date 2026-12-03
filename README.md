@@ -73,11 +73,7 @@
 <h2 align="center">🏆 Gɪᴛʜᴜʙ Tʀᴏᴘʜɪᴇs 🏆</h2>
 <p align="center">
   <a href="https://github.com/Ayesha-Ramzan">
-    <picture>
-      <source media="(prefers-color-scheme: dark)" srcset="https://github-profile-trophy-ruddy.vercel.app/?username=Ayesha-Ramzan&no-bg=true&row=2&column=6&margin-w=20&margin-h=20&theme=dracula">
-      <source media="(prefers-color-scheme: light)" srcset="https://github-profile-trophy-ruddy.vercel.app/?username=Ayesha-Ramzan&no-bg=true&row=2&column=6&margin-w=20&margin-h=20">
-      <img alt="GitHub Trophies" src="https://github-profile-trophy-ruddy.vercel.app/?username=Ayesha-Ramzan&no-bg=true&no-frame=true&row=2&column=6&margin-w=20&margin-h=20">
-    </picture>
+    <img alt="GitHub Trophies" src="https://github-profile-trophy-ruddy.vercel.app/?username=Ayesha-Ramzan&row=2&column=6&margin-w=20&margin-h=20&theme=dracula">
   </a>
 </p>
 <br />
