@@ -12,12 +12,11 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
-      - uses: Platane/snk@v3
+      - uses: actions/setup-node@v4
         with:
-          github_user_name: Ayesha-Ramzan
-          outputs: |
-            dist/github-contribution-grid-snake.svg?color_dots=#ffffff,#9be9a8,#40c463,#30a14e,#216e39
-            dist/github-contribution-grid-snake-dark.svg?palette=github-dark&color_dots=#ffffff,#01311f,#034525,#0f6d31,#00c647
+          node-version: 20
+      - name: Generate growing snake
+        run: node generate-snake.js
         env:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
       - uses: crazy-max/ghaction-github-pages@v4
