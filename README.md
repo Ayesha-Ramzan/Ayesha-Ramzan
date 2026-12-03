@@ -139,6 +139,16 @@
     <img src="https://activity-graph-kappa.vercel.app/graph?username=Ayesha-Ramzan&bg_color=3F3533&color=FFF8F2&line=E9B49C&point=F6D3C6&area=true&area_color=C98A72&hide_border=true&radius=16" border-radius="15">
 </div>
 
+<!--Snake Animation-->
+<h2 align="center">🐍 Sɴᴀᴋᴇ Gᴀᴍᴇ 🐍</h2>
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Ayesha-Ramzan/Ayesha-Ramzan/output/github-contribution-grid-snake-dark.svg">
+    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/Ayesha-Ramzan/Ayesha-Ramzan/output/github-contribution-grid-snake.svg">
+    <img alt="Snake eating my GitHub contributions" src="https://raw.githubusercontent.com/Ayesha-Ramzan/Ayesha-Ramzan/output/github-contribution-grid-snake.svg">
+  </picture>
+</p>
+
 ---
 
 <!--Dynamic Quote card updates everyday at 12 AM-->
