@@ -140,7 +140,7 @@
 </div>
 
 <!--Snake Animation-->
-<h2 align="center">🐍 Sɴᴀᴋᴇ Gᴀᴍᴇ 🐍</h2>
+<h2 align="center">Sɴᴀᴋᴇ Gᴀᴍᴇ🐍</h2>
 <p align="center">
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Ayesha-Ramzan/Ayesha-Ramzan/output/github-contribution-grid-snake-dark.svg">
@@ -152,7 +152,7 @@
 ---
 
 <!--Dynamic Quote card updates everyday at 12 AM-->
-<h2 align="center">🌟 Tʜᴏᴜɢʜᴛ ᴏғ ᴛʜᴇ Dᴀʏ 🌟</h2>
+<h2 align="center">Tʜᴏᴜɢʜᴛ ᴏғ ᴛʜᴇ Dᴀʏ 🌟</h2>
 
 <!--STARTS_HERE_QUOTE_CARD-->
 <p align="center">
