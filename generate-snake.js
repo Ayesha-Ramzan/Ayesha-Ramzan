@@ -16,7 +16,7 @@ const PALETTES = {
   light: {
     file: 'github-contribution-grid-snake.svg',
     empty: '#ffffff',
-    dots: ['#ffffff', '#9be9a8', '#40c463', '#30a14e', '#216e39'],
+    dots: ['#ffffff', '#40c463', '#30a14e', '#216e39', '#0e4429'],
     border: '#1b1f230a',
     snake: 'purple',
     head: '#5a005a',
