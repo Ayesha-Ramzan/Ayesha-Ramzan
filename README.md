@@ -165,10 +165,6 @@
 <img src="./instagram.png" width=50 height=50 alt="ayesh_ramzan786" style="margin-bottom: 5px;" />
 </a>
 
-<a href="https://github.com/Ayesha-Ramzan" target="_blank">
-<img src="./github.png" width=50 height=50 alt="Ayesha-Ramzan" style="margin-bottom: 5px;" />
-</a>
-
 <a href="https://www.linkedin.com/in/ayshramzan/" target="_blank">
 <img src="./linkedin.png" width=50 height=50 alt="linkedin" style="margin-bottom: 5px;" />
 </a>
