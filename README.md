@@ -157,11 +157,11 @@
 <img src="./gmail.png" width=50 height=50 alt="ayeshazubram@gmail.com" style="margin-bottom: 5px;" />
 </a>
 
-<a href="https://x.com/ayesha5044" target="_blank">
+<a href="https://x.com/ayeshramzan" target="_blank">
 <img src="./twitter.png" width=50 height=50 alt="ayesha5044" style="margin-bottom: 5px;" />
 </a>
 
-<a href="https://www.instagram.com/ayesh_ramzan786/" target="_blank">
+<a href="https://www.instagram.com/ayshramzan/" target="_blank">
 <img src="./instagram.png" width=50 height=50 alt="ayesh_ramzan786" style="margin-bottom: 5px;" />
 </a>
 
@@ -169,11 +169,11 @@
 <img src="./github.png" width=50 height=50 alt="Ayesha-Ramzan" style="margin-bottom: 5px;" />
 </a>
 
-<a href="https://www.linkedin.com/in/ayesha-ramzan-9632a83ba/" target="_blank">
+<a href="https://www.linkedin.com/in/ayshramzan/" target="_blank">
 <img src="./linkedin.png" width=50 height=50 alt="linkedin" style="margin-bottom: 5px;" />
 </a>
 
-<a href="https://www.facebook.com/people/AI-Yesha/pfbid02BV1wSxFjYRrLskmFwbQNG73hpmm4xTvjHymtCZyyy8QNDsV7nrQ33XX33j785wvwl/" target="_blank">
+<a href="https://www.facebook.com/ayshramzan" target="_blank">
 <img src="./facebook.png" width=50 height=50 alt="facebook" style="margin-bottom: 5px;" />
 </a>
 </div>
