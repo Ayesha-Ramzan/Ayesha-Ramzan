@@ -3,7 +3,7 @@
 README then points at the local file with ?v=<hash>, so GitHub's image proxy
 (camo) re-fetches whenever the card content changes. If a card service is
 down, the previous saved copy is kept."""
-import hashlib, re, sys, time, urllib.request
+import hashlib, json, os, re, sys, time, urllib.request
 
 U = "Ayesha-Ramzan"
 NS = "bg_color=35,2E2522,3F3533,5C4A43&title_color=F6D3C6&text_color=FFFFFF&icon_color=E9B49C"
@@ -16,6 +16,30 @@ CARDS = {
     "activity": "https://activity-graph-kappa.vercel.app/graph?username=%s&bg_color=3F3533&color=FFF8F2&line=E9B49C&point=F6D3C6&area=true&area_color=C98A72&hide_border=true&radius=16" % U,
 }
 
+
+
+def total_commits():
+    """Public commits + private contributions (GitHub only exposes the private
+    ones as one count). The stats service shows public commits only."""
+    q = '{user(login:"%s"){contributionsCollection{totalCommitContributions restrictedContributionsCount}}}' % U
+    req = urllib.request.Request("https://api.github.com/graphql", data=json.dumps({"query": q}).encode(),
+                                 headers={"Authorization": "bearer " + os.environ["GITHUB_TOKEN"], "User-Agent": "readme-card-refresh"})
+    c = json.load(urllib.request.urlopen(req, timeout=30))["data"]["user"]["contributionsCollection"]
+    return c["totalCommitContributions"] + c["restrictedContributionsCount"]
+
+
+def patch_stats(data):
+    try:
+        n = total_commits()
+    except Exception as e:
+        print(f"WARN commits: {e} (showing public only)", file=sys.stderr)
+        return data
+    s = data.decode()
+    s = re.sub(r'(data-testid="commits"\s*>)[^<]*<', rf"\g<1>{n:,}<", s)
+    s = re.sub(r"(Total Commits\s*\(last year\)\s*:\s*)[\d,.k]+", rf"\g<1>{n:,}", s)
+    return s.encode()
+
+
 readme = open("README.md").read()
 for name, url in CARDS.items():
     path = f"assets/{name}.svg"
@@ -24,6 +48,8 @@ for name, url in CARDS.items():
         data = urllib.request.urlopen(req, timeout=40).read()
         if b"<svg" not in data[:2000]:
             raise ValueError("not an svg")
+        if name == "stats":
+            data = patch_stats(data)
         open(path, "wb").write(data)
     except Exception as e:
         print(f"WARN {name}: {e} (keeping old copy)", file=sys.stderr)
