@@ -16,7 +16,7 @@ permissions:
   contents: write
 
 concurrency:
-  group: update-streak
+  group: refresh-cards
   cancel-in-progress: false
 
 jobs:
@@ -31,11 +31,14 @@ jobs:
 
       - name: Commit if changed
         run: |
-          git add assets README.md
-          if git diff --cached --quiet; then
-            echo "No changes"
-            exit 0
-          fi
-          git -c user.name='Ayesha-Ramzan' -c user.email='ayeshazubram@gmail.com' commit -m "Refresh README cards"
-          git pull --rebase origin main
-          git push
+          for i in 1 2 3; do
+            git add assets README.md
+            if git diff --cached --quiet; then echo "No changes"; exit 0; fi
+            git -c user.name='Ayesha-Ramzan' -c user.email='ayeshazubram@gmail.com' commit -q -m "Refresh README cards"
+            git fetch -q origin main
+            if git push -q origin HEAD:main; then exit 0; fi
+            # lost a race: start over from latest main and regenerate
+            git reset -q --hard origin/main
+            python3 scripts/refresh-cards.py
+          done
+          exit 1
