@@ -11,6 +11,11 @@ on:
   # "contribution" event, so we poll every 2 hours; ~10s per run)
   schedule:
     - cron: '7 */2 * * *'
+  # GitHub often never fires a new cron (this one had 0 scheduled runs), so also
+  # piggy-back on the quote/pacman crons, which do run reliably
+  workflow_run:
+    workflows: ["Update Quote", "Generate Pacman"]
+    types: [completed]
 
 permissions:
   contents: write
