@@ -1,0 +1,41 @@
+name: Refresh README Cards
+
+on:
+  workflow_dispatch:
+  # runs right after any push to this repo (a commit = a contribution)
+  push:
+    branches: [main]
+    paths-ignore:
+      - 'assets/**'
+  # safety net for commits made in OTHER repos (GitHub has no account-wide
+  # "contribution" event, so we poll every 2 hours; ~10s per run)
+  schedule:
+    - cron: '7 */2 * * *'
+
+permissions:
+  contents: write
+
+concurrency:
+  group: update-streak
+  cancel-in-progress: false
+
+jobs:
+  streak:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Fetch fresh cards
+        run: python3 scripts/refresh-cards.py
+
+      - name: Commit if changed
+        run: |
+          git add assets README.md
+          if git diff --cached --quiet; then
+            echo "No changes"
+            exit 0
+          fi
+          git -c user.name='Ayesha-Ramzan' -c user.email='ayeshazubram@gmail.com' commit -m "Refresh README cards"
+          git pull --rebase origin main
+          git push

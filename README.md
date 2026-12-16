@@ -80,7 +80,7 @@ I am an AI Engineer and Full-Stack Developer with a huge love for Python, Agenti
 <h2 align="center">🏆 Gɪᴛʜᴜʙ Tʀᴏᴘʜɪᴇs 🏆</h2>
 <p align="center">
   <a href="https://github.com/Ayesha-Ramzan">
-    <img alt="GitHub Trophies" src="https://github-profile-trophy-ruddy.vercel.app/?username=Ayesha-Ramzan&row=2&column=6&margin-w=20&margin-h=20&theme=dracula">
+    <img alt="GitHub Trophies" src="assets/trophies.svg?v=1ee6f3cf">
   </a>
 </p>
 <br />
@@ -94,7 +94,7 @@ I am an AI Engineer and Full-Stack Developer with a huge love for Python, Agenti
       <h3 align="center"><strong>Gɪᴛʜᴜʙ Sᴛᴀᴛs</strong></h3>
       <p align="center">
         <a href="https://github.com/Ayesha-Ramzan">
-          <img align="center" src="https://github-readme-stats-xi-seven-23.vercel.app/api?username=Ayesha-Ramzan&count_private=true&show_icons=true&theme=nightowl&bg_color=35,2E2522,3F3533,5C4A43&title_color=F6D3C6&text_color=FFFFFF&icon_color=E9B49C&ring_color=E9B49C&border_radius=16&hide_border=true&rank_icon=github&hide=prs,issues,contribs&show=reviews,prs_merged,prs_merged_percentage" alt="GitHub Stats" />
+          <img align="center" src="assets/stats.svg?v=47a4e046" alt="GitHub Stats" />
         </a>
       </p>
     </td>
@@ -112,7 +112,7 @@ I am an AI Engineer and Full-Stack Developer with a huge love for Python, Agenti
       <h3 align="center"><strong>Lᴀᴛᴇsᴛ Pʀᴏᴊᴇᴄᴛ</strong></h3>
       <p align="center">
         <a href="https://github.com/Ayesha-Ramzan/Jarvis-AI-COO">
-          <img align="center" width="470" src="https://github-readme-stats-xi-seven-23.vercel.app/api/pin/?username=Ayesha-Ramzan&repo=Jarvis-AI-COO&theme=nightowl&show_owner=true&bg_color=35,2E2522,3F3533,5C4A43&title_color=F6D3C6&text_color=FFFFFF&icon_color=E9B49C&border_radius=16&hide_border=true" alt="Jarvis-AI-COO" />
+          <img align="center" width="470" src="assets/pin-jarvis.svg?v=e03edc53" alt="Jarvis-AI-COO" />
         </a>
       </p>
     </td>
@@ -120,7 +120,7 @@ I am an AI Engineer and Full-Stack Developer with a huge love for Python, Agenti
       <h3 align="center"><strong>Tᴏᴘ Cᴏɴᴛʀɪʙᴜᴛɪᴏɴs</strong></h3>
       <p align="center">
         <a href="https://github.com/Ayesha-Ramzan">
-          <img align="center" src="https://github-repository-contribution-stat-green.vercel.app/api?username=Ayesha-Ramzan&limit=2&theme=nightowl&show_owner=true&combine_all_yearly_contributions=false&bg_color=35,2E2522,3F3533,5C4A43&title_color=F6D3C6&text_color=FFFFFF&icon_color=E9B49C&hide_border=true&border_radius=16" alt="Top Repo" />
+          <img align="center" src="assets/repo-contrib.svg?v=62c411b2" alt="Top Repo" />
         </a>
       </p>
     </td>
@@ -131,7 +131,7 @@ I am an AI Engineer and Full-Stack Developer with a huge love for Python, Agenti
 <!--Contribution Graph-->
 <h2 align="center">📈 Cᴏɴᴛʀɪʙᴜᴛɪᴏɴ Gʀᴀᴘʜ 📈</h2>
 <div align="center">
-    <img src="https://activity-graph-kappa.vercel.app/graph?username=Ayesha-Ramzan&bg_color=3F3533&color=FFF8F2&line=E9B49C&point=F6D3C6&area=true&area_color=C98A72&hide_border=true&radius=16" border-radius="15">
+    <img src="assets/activity.svg?v=0a7ba5ae" border-radius="15">
 </div>
 
 <!--Snake Animation-->
