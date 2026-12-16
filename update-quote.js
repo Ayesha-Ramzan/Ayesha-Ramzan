@@ -19,10 +19,6 @@ function updateQuote() {
 
     const readmePath = './README.md';
     let readme = fs.readFileSync(readmePath, 'utf-8');
-    // Cache-buster: GitHub's image proxy (camo) caches the streak card, which
-    // made it show a stale number. A new ?v=<date> forces a fresh fetch daily.
-    const today = new Date().toISOString().slice(0, 10);
-    readme = readme.replace(/(streak-stats\.demolab\.com\/\?user=[^"]*?)(&v=\d{4}-\d{2}-\d{2})?"/, `$1&v=${today}"`);
     fs.writeFileSync(readmePath, readme.replace(/<!--STARTS_HERE_QUOTE_CARD-->[\s\S]*?<!--ENDS_HERE_QUOTE_CARD-->/, cardDesign.trim()));
   } catch (error) {
     console.error('Error updating quote:', error);
