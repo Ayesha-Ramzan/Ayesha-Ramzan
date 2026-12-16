@@ -2,8 +2,15 @@ name: Update Streak Card
 
 on:
   workflow_dispatch:
+  # runs right after any push to this repo (a commit = a contribution)
+  push:
+    branches: [main]
+    paths-ignore:
+      - 'assets/streak.svg'
+  # safety net for commits made in OTHER repos (GitHub has no account-wide
+  # "contribution" event, so we poll every 2 hours; ~10s per run)
   schedule:
-    - cron: '7,37 * * * *'
+    - cron: '7 */2 * * *'
 
 permissions:
   contents: write
