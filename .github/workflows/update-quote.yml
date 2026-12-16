@@ -3,20 +3,30 @@ name: Update Quote
 on:
   workflow_dispatch:
   schedule:
-    - cron: '0 19 * * *'  # every day at 12:00 AM Pakistan time
+    # GitHub delays/drops cron jobs at busy times (esp. on the hour), so run
+    # several times a day at odd minutes. The quote is chosen by UTC date, so
+    # only the first run of each day commits; the rest are no-ops. This keeps
+    # at least one commit on every day => contribution streak never breaks.
+    - cron: '17 0 * * *'
+    - cron: '43 5 * * *'
+    - cron: '29 11 * * *'
+    - cron: '53 17 * * *'
 
 permissions:
   contents: write
 
+concurrency:
+  group: update-quote
+  cancel-in-progress: false
+
 jobs:
   update-readme:
     runs-on: ubuntu-latest
+    timeout-minutes: 5
     steps:
-      - name: Checkout repository
-        uses: actions/checkout@v4
+      - uses: actions/checkout@v4
 
-      - name: Set up Node.js
-        uses: actions/setup-node@v4
+      - uses: actions/setup-node@v4
         with:
           node-version: 20
 
@@ -26,5 +36,10 @@ jobs:
       - name: Commit and push changes
         run: |
           git add README.md
-          git -c user.name='Ayesha-Ramzan' -c user.email='ayeshazubram@gmail.com' commit -m "Update README with daily quote" || echo "No changes"
+          if git diff --cached --quiet; then
+            echo "No changes"
+            exit 0
+          fi
+          git -c user.name='Ayesha-Ramzan' -c user.email='ayeshazubram@gmail.com' commit -m "Update README with daily quote"
+          git pull --rebase origin main
           git push

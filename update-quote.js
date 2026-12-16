@@ -1,9 +1,13 @@
 const fs = require('fs');
 
+// Pick the quote from the UTC date (not randomly) so every run on the same
+// day is identical: re-runs never create extra commits, and the first run of
+// each new UTC day always produces exactly one commit (keeps the streak alive).
 function updateQuote() {
   try {
     const quotes = require('./quotes.json');
-    const { quote, author } = quotes[Math.floor(Math.random() * quotes.length)];
+    const day = Math.floor(Date.now() / 86400000);
+    const { quote, author } = quotes[day % quotes.length];
 
     const cardDesign = `
 <!--STARTS_HERE_QUOTE_CARD-->
@@ -15,7 +19,7 @@ function updateQuote() {
 
     const readmePath = './README.md';
     const readme = fs.readFileSync(readmePath, 'utf-8');
-    fs.writeFileSync(readmePath, readme.replace(/<!--STARTS_HERE_QUOTE_CARD-->(.|\n)*<!--ENDS_HERE_QUOTE_CARD-->/, cardDesign.trim()));
+    fs.writeFileSync(readmePath, readme.replace(/<!--STARTS_HERE_QUOTE_CARD-->[\s\S]*?<!--ENDS_HERE_QUOTE_CARD-->/, cardDesign.trim()));
   } catch (error) {
     console.error('Error updating quote:', error);
     process.exit(1);

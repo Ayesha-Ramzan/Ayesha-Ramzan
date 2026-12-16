@@ -12,26 +12,29 @@
 
 <br/>
 
-<!--Night Owl image-->
-<div>
-  <img align="right" width="40%" src="https://owlbertsio-resized.s3.amazonaws.com/Popper.psd.full.png">
-</div>
+<!--Intro: text left, owl right-->
+<table width="100%">
+  <tr>
+    <td width="60%" valign="top">
 
-<!--Header Name-->
 # <img src="https://emojis.slackmojis.com/emojis/images/1531849430/4246/blob-sunglasses.gif?1531849430" width="30"/> ɪ'ᴍ ᴀʏᴇsʜᴀ ʀᴀᴍᴢᴀɴ!
 *AI Engineer & Full-Stack Developer*
-<br />
 
-<!--Start Intro-->
-<p align="left">I am an AI Engineer and Full-Stack Developer with a huge love for Python, Agentic AI, FastAPI, React.js, Next.js, PostgreSQL, REST APIs and WhatsApp Automation.</p>
+I am an AI Engineer and Full-Stack Developer with a huge love for Python, Agentic AI, FastAPI, React.js, Next.js, PostgreSQL, REST APIs and WhatsApp Automation.
 
--  Student of life-BSCS student from Lahore, Pakistan :)
--  I'm currently learning multi-agent systems; I believe every day is a learning opportunity.
--  I build AI agents, chatbots, voice assistants and WhatsApp bots that get real work done.
--  I ship full-stack web apps from first idea all the way to production.
--  Love turning ideas into products people actually use.
--  Visit my [Portfolio](https://ayesha-ramzan.vercel.app) for more details about me.
-<!--End Intro-->
+- 🎓 Student of life, BSCS student from Lahore, Pakistan :)
+- 🌱 Currently learning multi-agent systems; every day is a learning opportunity.
+- 🤖 I build AI agents, chatbots, voice assistants and WhatsApp bots that get real work done.
+- 🚀 I ship full-stack web apps from first idea all the way to production.
+- 💡 Love turning ideas into products people actually use.
+- 🌐 Visit my [Portfolio](https://ayesha-ramzan.vercel.app) for more details about me.
+
+    </td>
+    <td width="40%" align="center" valign="middle">
+      <img width="100%" alt="Owlbert" src="https://owlbertsio-resized.s3.amazonaws.com/Popper.psd.full.png">
+    </td>
+  </tr>
+</table>
 
 <!--Profile Count Badge-->
 <p align="left">
@@ -41,33 +44,37 @@
 ---
 
 
-<!--Languages and Tools Section-->       
-<h2 align="center">Tᴇᴄʜ sᴛᴀᴄᴋ & Lᴀᴛᴇsᴛ ʙʟᴏɢs</h2> 
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="./Skills_Animation_Dark.gif">
-  <source media="(prefers-color-scheme: light)" srcset="./Skills_Animation_White.gif">
-  <img align="left" alt="GIF description" src="./Skills_Animation_White.gif">
-</picture>
-<br />
+<!--Languages and Tools Section-->
+<h2 align="center">Tᴇᴄʜ sᴛᴀᴄᴋ</h2>
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="./Skills_Animation_Dark.gif">
+    <source media="(prefers-color-scheme: light)" srcset="./Skills_Animation_White.gif">
+    <img alt="Tech stack" src="./Skills_Animation_White.gif" width="100%">
+  </picture>
+</p>
 
-<h3 align="left">Current Learning</h3>
-<ul align="left">
-  <li>Building multi-agent AI systems with tool use, memory and planning.</li>
-  <li>Exploring LLM evaluation — testing prompts and measuring agent quality.</li>
-  <li>Improving my skills in cloud deployment with Docker and CI/CD.</li>
-</ul>
-
-<h3 align="left">Recent Builds</h3>
-<ul align="left">
-  <li><a href="https://ayesha-ramzan.vercel.app">🔥Portfolio: multi-page, animated, 100 accessibility score 🎨</a></li>
-  <li><a href="https://github.com/Ayesha-Ramzan/Jarvis-AI-COO">🔥JARVIS AI COO: multi-tenant FastAPI backend with 66 tests 🤖</a></li>
-  <li><a href="https://github.com/Ayesha-Ramzan/Restaurant-WA-Order-Bot">Restaurant WhatsApp Order Bot: menu, orders &amp; payments 🍽️</a></li>
-</ul>
+<table width="100%">
+  <tr>
+    <td width="50%" valign="top">
+      <h3>Current Learning</h3>
+      <ul>
+        <li>Building multi-agent AI systems with tool use, memory and planning.</li>
+        <li>Exploring LLM evaluation: testing prompts and measuring agent quality.</li>
+        <li>Improving my skills in cloud deployment with Docker and CI/CD.</li>
+      </ul>
+    </td>
+    <td width="50%" valign="top">
+      <h3>Recent Builds</h3>
+      <ul>
+        <li><a href="https://ayesha-ramzan.vercel.app">🔥 Portfolio: multi-page, animated, 100 accessibility score 🎨</a></li>
+        <li><a href="https://github.com/Ayesha-Ramzan/Jarvis-AI-COO">🔥 JARVIS AI COO: multi-tenant FastAPI backend with 66 tests 🤖</a></li>
+        <li><a href="https://github.com/Ayesha-Ramzan/Restaurant-WA-Order-Bot">Restaurant WhatsApp Order Bot: menu, orders &amp; payments 🍽️</a></li>
+      </ul>
+    </td>
+  </tr>
+</table>
 <br />
-<br />
-<br />
-<br />
-
 
 <!--Trophies Section-->
 <h2 align="center">🏆 Gɪᴛʜᴜʙ Tʀᴏᴘʜɪᴇs 🏆</h2>
@@ -139,12 +146,12 @@
 
 ---
 
-<!--Dynamic Quote card updates everyday at 12 AM-->
+<!--Dynamic Quote card updates daily-->
 <h2 align="center">Tʜᴏᴜɢʜᴛ ᴏғ ᴛʜᴇ Dᴀʏ 🌟</h2>
 
 <!--STARTS_HERE_QUOTE_CARD-->
 <p align="center">
-    <img src="https://readme-daily-quotes.vercel.app/api?author=Vincent%20van%20Gogh&quote=Great%20things%20are%20done%20by%20a%20series%20of%20small%20things%20brought%20together.&theme=dark&bg_color=3F3533&author_color=E9B49C&accent_color=F6D3C6">
+    <img src="https://readme-daily-quotes.vercel.app/api?author=Alan%20Kay&quote=The%20best%20way%20to%20predict%20the%20future%20is%20to%20invent%20it.&theme=dark&bg_color=3F3533&author_color=E9B49C&accent_color=F6D3C6">
 </p>
 <!--ENDS_HERE_QUOTE_CARD-->
 
