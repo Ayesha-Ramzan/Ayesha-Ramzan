@@ -80,7 +80,7 @@ I am an AI Engineer and Full-Stack Developer with a huge love for Python, Agenti
 <h2 align="center">🏆 Gɪᴛʜᴜʙ Tʀᴏᴘʜɪᴇs 🏆</h2>
 <p align="center">
   <a href="https://github.com/Ayesha-Ramzan">
-    <img alt="GitHub Trophies" src="assets/trophies.svg?v=b9de1678">
+    <img alt="GitHub Trophies" src="assets/trophies.svg?v=a836d76a">
   </a>
 </p>
 <br />
@@ -94,7 +94,7 @@ I am an AI Engineer and Full-Stack Developer with a huge love for Python, Agenti
       <h3 align="center"><strong>Gɪᴛʜᴜʙ Sᴛᴀᴛs</strong></h3>
       <p align="center">
         <a href="https://github.com/Ayesha-Ramzan">
-          <img align="center" src="assets/stats.svg?v=7a891394" alt="GitHub Stats" />
+          <img align="center" src="assets/stats.svg?v=427814df" alt="GitHub Stats" />
         </a>
       </p>
     </td>
@@ -102,7 +102,7 @@ I am an AI Engineer and Full-Stack Developer with a huge love for Python, Agenti
       <h3 align="center"><strong>Sᴛʀᴇᴀᴋ Sᴛᴀᴛs</strong></h3>
       <p align="center">
         <a href="https://github.com/Ayesha-Ramzan">
-          <img align="center" src="assets/streak.svg?v=fd965c2d" alt="Streak Stats" />
+          <img align="center" src="assets/streak.svg?v=ba3a95a1" alt="Streak Stats" />
         </a>
       </p>
     </td>
@@ -131,7 +131,7 @@ I am an AI Engineer and Full-Stack Developer with a huge love for Python, Agenti
 <!--Contribution Graph-->
 <h2 align="center">📈 Cᴏɴᴛʀɪʙᴜᴛɪᴏɴ Gʀᴀᴘʜ 📈</h2>
 <div align="center">
-    <img src="assets/activity.svg?v=d2bc35cc" border-radius="15">
+    <img src="assets/activity.svg?v=28af332a" border-radius="15">
 </div>
 
 <!--Snake Animation-->
