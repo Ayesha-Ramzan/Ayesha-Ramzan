@@ -151,7 +151,7 @@ I am an AI Engineer and Full-Stack Developer with a huge love for Python, Agenti
 
 <!--STARTS_HERE_QUOTE_CARD-->
 <p align="center">
-    <img src="https://readme-daily-quotes.vercel.app/api?author=Benjamin%20Franklin&quote=Well%20done%20is%20better%20than%20well%20said.&theme=dark&bg_color=3F3533&author_color=E9B49C&accent_color=F6D3C6">
+    <img src="https://readme-daily-quotes.vercel.app/api?author=Robin%20Sharma&quote=Dream%20big.%20Start%20small.%20Act%20now.&theme=dark&bg_color=3F3533&author_color=E9B49C&accent_color=F6D3C6">
 </p>
 <!--ENDS_HERE_QUOTE_CARD-->
 
