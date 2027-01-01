@@ -102,7 +102,7 @@ I am an AI Engineer and Full-Stack Developer with a huge love for Python, Agenti
       <h3 align="center"><strong>Sᴛʀᴇᴀᴋ Sᴛᴀᴛs</strong></h3>
       <p align="center">
         <a href="https://github.com/Ayesha-Ramzan">
-          <img align="center" src="assets/streak.svg?v=2475fedf" alt="Streak Stats" />
+          <img align="center" src="assets/streak.svg?v=a6379049" alt="Streak Stats" />
         </a>
       </p>
     </td>
