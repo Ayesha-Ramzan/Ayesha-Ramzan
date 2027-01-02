@@ -94,7 +94,7 @@ I am an AI Engineer and Full-Stack Developer with a huge love for Python, Agenti
       <h3 align="center"><strong>Gɪᴛʜᴜʙ Sᴛᴀᴛs</strong></h3>
       <p align="center">
         <a href="https://github.com/Ayesha-Ramzan">
-          <img align="center" src="assets/stats.svg?v=91e985c0" alt="GitHub Stats" />
+          <img align="center" src="assets/stats.svg?v=6cc01639" alt="GitHub Stats" />
         </a>
       </p>
     </td>
@@ -102,7 +102,7 @@ I am an AI Engineer and Full-Stack Developer with a huge love for Python, Agenti
       <h3 align="center"><strong>Sᴛʀᴇᴀᴋ Sᴛᴀᴛs</strong></h3>
       <p align="center">
         <a href="https://github.com/Ayesha-Ramzan">
-          <img align="center" src="assets/streak.svg?v=a6379049" alt="Streak Stats" />
+          <img align="center" src="assets/streak.svg?v=24a91a55" alt="Streak Stats" />
         </a>
       </p>
     </td>
@@ -112,7 +112,7 @@ I am an AI Engineer and Full-Stack Developer with a huge love for Python, Agenti
       <h3 align="center"><strong>Lᴀᴛᴇsᴛ Pʀᴏᴊᴇᴄᴛ</strong></h3>
       <p align="center">
         <a href="https://github.com/Ayesha-Ramzan/Jarvis-AI-COO">
-          <img align="center" width="470" src="assets/pin-jarvis.svg?v=91e985c0" alt="Jarvis-AI-COO" />
+          <img align="center" width="470" src="assets/pin-jarvis.svg?v=e03edc53" alt="Jarvis-AI-COO" />
         </a>
       </p>
     </td>
@@ -120,7 +120,7 @@ I am an AI Engineer and Full-Stack Developer with a huge love for Python, Agenti
       <h3 align="center"><strong>Tᴏᴘ Cᴏɴᴛʀɪʙᴜᴛɪᴏɴs</strong></h3>
       <p align="center">
         <a href="https://github.com/Ayesha-Ramzan">
-          <img align="center" src="assets/repo-contrib.svg?v=c64e0d17" alt="Top Repo" />
+          <img align="center" src="assets/repo-contrib.svg?v=62c411b2" alt="Top Repo" />
         </a>
       </p>
     </td>
@@ -131,7 +131,7 @@ I am an AI Engineer and Full-Stack Developer with a huge love for Python, Agenti
 <!--Contribution Graph-->
 <h2 align="center">📈 Cᴏɴᴛʀɪʙᴜᴛɪᴏɴ Gʀᴀᴘʜ 📈</h2>
 <div align="center">
-    <img src="assets/activity.svg?v=116fec63" border-radius="15">
+    <img src="assets/activity.svg?v=25dbff3c" border-radius="15">
 </div>
 
 <!--Snake Animation-->

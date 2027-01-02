@@ -2,15 +2,10 @@ name: Update Quote
 
 on:
   workflow_dispatch:
+  # twice a day: 9:17 AM and 9:17 PM Pakistan time. The quote is chosen by UTC
+  # date, so only the first run of each day commits (keeps the streak alive).
   schedule:
-    # GitHub delays/drops cron jobs at busy times (esp. on the hour), so run
-    # several times a day at odd minutes. The quote is chosen by UTC date, so
-    # only the first run of each day commits; the rest are no-ops. This keeps
-    # at least one commit on every day => contribution streak never breaks.
-    - cron: '17 0 * * *'
-    - cron: '43 5 * * *'
-    - cron: '29 11 * * *'
-    - cron: '53 17 * * *'
+    - cron: '17 4,16 * * *'
 
 permissions:
   contents: write

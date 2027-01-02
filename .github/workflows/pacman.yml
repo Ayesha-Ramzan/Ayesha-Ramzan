@@ -1,7 +1,7 @@
 name: Generate Pacman
 on:
   schedule:
-    - cron: "37 */12 * * *"
+    - cron: "57 4,16 * * *"
   workflow_dispatch:
 
 permissions:

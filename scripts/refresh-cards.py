@@ -2,7 +2,7 @@
 """Fetch every dynamic README card fresh and store it in assets/.
 README then points at the local file with ?v=<hash>, so GitHub's image proxy
 (camo) re-fetches whenever the card content changes. If a card service is
-down, the previous saved copy is kept."""
+down or sends an error card, the previous saved copy is kept."""
 import hashlib, json, os, re, sys, time, urllib.request
 
 U = "Ayesha-Ramzan"
@@ -13,7 +13,7 @@ CARDS = {
     "stats": "https://github-readme-stats-xi-seven-23.vercel.app/api?username=%s&count_private=true&show_icons=true&theme=nightowl&%s&ring_color=E9B49C&border_radius=16&hide_border=true&rank_icon=github&hide=prs,issues,contribs&show=reviews,prs_merged,prs_merged_percentage" % (U, NS),
     "pin-jarvis": "https://github-readme-stats-xi-seven-23.vercel.app/api/pin/?username=%s&repo=Jarvis-AI-COO&theme=nightowl&show_owner=true&%s&border_radius=16&hide_border=true" % (U, NS),
     "repo-contrib": "https://github-repository-contribution-stat-green.vercel.app/api?username=%s&limit=2&theme=nightowl&show_owner=true&combine_all_yearly_contributions=false&%s&hide_border=true&border_radius=16" % (U, NS),
-    "activity": "https://activity-graph-kappa.vercel.app/graph?username=%s&bg_color=3F3533&color=FFF8F2&line=E9B49C&point=F6D3C6&area=true&area_color=C98A72&hide_border=true&radius=16" % U,
+    "activity": "https://github-readme-activity-graph.vercel.app/graph?username=%s&bg_color=3F3533&color=FFF8F2&line=E9B49C&point=F6D3C6&area=true&area_color=C98A72&hide_border=true&radius=16" % U,
 }
 
 
@@ -48,6 +48,9 @@ for name, url in CARDS.items():
         data = urllib.request.urlopen(req, timeout=40).read()
         if b"<svg" not in data[:2000]:
             raise ValueError("not an svg")
+        # these services report failures as an SVG with HTTP 200
+        if b"Something went wrong" in data or b"Can't fetch" in data:
+            raise ValueError("service returned an error card")
         if name == "stats":
             data = patch_stats(data)
         open(path, "wb").write(data)
